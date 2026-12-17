@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "929745353710",
+    "project_id": "rplwiwi-app",
+    "storage_bucket": "rplwiwi-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:929745353710:android:8188912b3b2a65e215ecff",
+        "android_client_info": {
+          "package_name": "com.example.utswiwi"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBuMo8NBufKQ8SuEZ2HXvM1MS0cQlxpMU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
